@@ -1,0 +1,9 @@
+{
+  "total": 180,
+  "duracao": 10,
+  "largura": 1280,
+  "altura": 720,
+  "arquivo_original": "secao2.mp4",
+  "desktop": "assets/frames/secao2/desktop/f_{n}.webp",
+  "mobile": "assets/frames/secao2/mobile/f_{n}.webp"
+}
