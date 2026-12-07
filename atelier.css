@@ -1,0 +1,192 @@
+/* Prime Home Decor — direção editorial */
+:root{--fundo:#f7f2e9;--fundo-2:#ebe2d3;--texto:#27211f;--texto-suave:#6b6057;--acento:#b18c55;--acento-escuro:#7a552e;--linha:rgb(95 69 44 / .22);--vinho:#321c23;--ouro:#dfc18a;--marfim:#f7f2e9;--gutter:clamp(24px,6vw,108px);--largura:1400px}
+body{font-size:16px;line-height:1.85}
+h1,h2,h3{letter-spacing:-.045em}
+h2{font-size:clamp(52px,5.8vw,88px);line-height:1.02}
+.topo{background:rgb(25 24 23 / .94);border-bottom-color:rgb(223 193 138 / .24)}
+.topo-interior{height:92px;max-width:1760px}
+.marca-logo{width:170px;height:58px}
+.menu{font-size:12px;letter-spacing:.055em;gap:30px}
+.menu-cta{border-color:#bd9b64;padding:12px 24px}
+.menu-cta:hover{background:var(--ouro);color:#241c17!important}
+.assinatura{display:block;font:500 11px/1.5 var(--fonte-texto);letter-spacing:.19em;text-transform:uppercase;margin-bottom:22px}
+.rotulo{font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:26px}
+.rotulo::after{width:36px;margin-left:20px}
+.botao{min-height:56px;padding:17px 28px;font-size:12px;letter-spacing:.055em;gap:24px;background:var(--vinho);border-color:var(--vinho);color:var(--marfim)}
+.botao::after{content:'↗';font-size:19px;font-weight:400;line-height:1}
+.botao:hover{background:#53303a;border-color:#53303a}
+.link-editorial{font-size:12px;letter-spacing:.035em;padding-bottom:9px}
+.link-editorial::after{content:'↗';margin-left:20px;font-size:17px}
+.painel--editorial{background:transparent}
+.momento{width:min(760px,56vw);bottom:18%}
+.painel--cinema .assinatura{color:#e8d2ab;text-shadow:0 1px 10px #000}
+.painel--cinema h1{font-size:clamp(72px,7.4vw,122px);line-height:.98;margin-bottom:28px}
+.painel--cinema>p:not(.destaque){max-width:38ch;font-size:15px;line-height:1.85;margin-bottom:30px;color:#f5eadc}
+.painel--cinema em{color:#e9c58a}
+.painel--cinema .botao{background:var(--ouro);border-color:var(--ouro);color:#2b211a}
+.painel--cinema .botao:hover{background:#f0d6a8;border-color:#f0d6a8}
+.cine-vinheta{background:linear-gradient(90deg,rgb(16 14 13 / .75),rgb(16 14 13 / .18) 58%,rgb(16 14 13 / .06)),linear-gradient(0deg,rgb(16 14 13 / .62),transparent 60%)}
+.momento--direita{width:min(470px,37vw);bottom:18%}
+.momento--final{width:min(540px,40vw);bottom:19%}
+.momento--final .destaque{font-size:clamp(42px,4.2vw,66px)}
+.cine-rodape{background:transparent;font-size:10px;text-transform:uppercase;letter-spacing:.13em;padding-bottom:28px}
+/* A darker reading gradient gives the second film room to show through. */
+#sobre.sobre-video,#sobre.sobre-video .sobre-palco{background:#201c1a;color:var(--marfim)}
+#sobre.sobre-video .sobre-leitura{background:linear-gradient(90deg,rgb(21 18 17 / .96),rgb(21 18 17 / .89) 30%,rgb(21 18 17 / .34) 67%,rgb(21 18 17 / .12)),linear-gradient(0deg,#201c1a,transparent 14%,transparent 86%,#201c1a)}
+#sobre.sobre-video .sobre-midia{mask-image:none;-webkit-mask-image:none}
+#sobre.sobre-video h2{font-size:clamp(50px,5.3vw,80px)}
+#sobre.sobre-video p{color:#dfd4c5;font-size:15px;line-height:1.85}
+#sobre.sobre-video em,#sobre.sobre-video .rotulo{color:var(--ouro)}
+#sobre.sobre-video .link-editorial{color:var(--marfim);border-color:#b18c55}
+/* Photography leads the story, with the room allowed its full composition. */
+.destaques{padding-top:110px;padding-bottom:120px;background:var(--fundo)}
+.cabecalho-secao{max-width:100%;display:grid;grid-template-columns:1.2fr 1fr;column-gap:12%;align-items:end;padding-bottom:0}
+.cabecalho-secao .rotulo{grid-column:1/-1}
+.cabecalho-secao h2{margin-bottom:0}
+.cabecalho-secao>p{max-width:38ch;padding-bottom:6px}
+.editorial-grade{grid-template-columns:1fr 1fr;gap:80px 6%;margin-top:60px}
+.editorial-peca--principal{grid-column:1/-1;grid-row:auto;display:grid;grid-template-columns:1.5fr 1fr;background:var(--vinho);color:var(--marfim)}
+.editorial-peca--principal .editorial-foto{height:auto;min-height:650px;aspect-ratio:1/1.04}
+.editorial-peca--principal .editorial-legenda{padding:60px 14%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.editorial-peca--principal h3{font-size:clamp(44px,4.2vw,66px);line-height:1.05;margin-bottom:24px}
+.editorial-peca--principal em,.editorial-peca--principal .assinatura{color:var(--ouro)}
+.editorial-peca--principal p{color:#e2d4cc;font-size:15px}
+.editorial-peca--principal .link-editorial{margin-top:32px;color:var(--marfim);border-color:#bd9b64}
+.editorial-foto{height:auto;aspect-ratio:1.13;overflow:hidden;background:#ede6dc}
+.editorial-foto .arte--galeria{position:relative;z-index:auto;mask-image:none;-webkit-mask-image:none;mix-blend-mode:normal;object-fit:cover;transition:transform 1.2s var(--ease)}
+.editorial-peca:hover .arte--galeria{transform:scale(1.025)}
+.editorial-peca--tapete{padding-top:0}
+.editorial-peca--objeto{grid-column:auto}
+.editorial-peca--objeto .editorial-foto{height:auto}
+.editorial-legenda{padding-top:30px}
+.editorial-legenda .assinatura{color:#8b6335;font-size:10px;margin-bottom:14px}
+.editorial-peca--principal .editorial-legenda .assinatura{color:var(--ouro)}
+.editorial-legenda h3{font-size:clamp(34px,3.2vw,48px);line-height:1.1}
+.editorial-legenda p{max-width:43ch}
+.colecoes{background:#eae0d1;min-height:0;padding-block:110px}
+.colecoes-grade{grid-template-columns:1fr 1fr;gap:8%}
+.colecoes-texto h2{font-size:clamp(50px,5vw,76px);margin-bottom:24px}
+.colecoes-texto>p{max-width:40ch;font-size:15px}
+.categoria{padding-block:19px;border-bottom-color:rgb(86 57 35 / .25)}
+.categoria span{font-size:clamp(28px,2.7vw,39px)}
+.categoria::after{content:'↗';position:absolute;right:0;top:25px;font-size:20px;transition:transform .3s}
+.categoria:hover::after{transform:translate(3px,-3px)}
+.categoria small{padding-right:20px;font-size:12px}
+.categoria.selecionada{color:#713b42}
+.colecao-imagem{height:auto;aspect-ratio:.93;background:#f7f4ee}
+.colecao-imagem .arte--produto{z-index:0;mask-image:none;-webkit-mask-image:none;mix-blend-mode:multiply;object-fit:contain;padding:30px}
+.colecao-legenda{text-align:left;padding-top:24px}
+.colecao-legenda p{font-size:13px;margin-bottom:5px}
+.diferenciais{background:var(--vinho);color:var(--marfim);min-height:900px}
+.diferenciais .detalhe-arte{width:54%;opacity:1;mix-blend-mode:normal;mask-image:linear-gradient(90deg,#000 65%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 65%,transparent)}
+.diferenciais .secao-grade--direita{grid-template-columns:1fr minmax(0,570px);gap:8%}
+.diferenciais .painel--editorial{background:transparent;padding-left:0}
+.diferenciais h2{font-size:clamp(48px,4.8vw,72px)}
+.diferenciais .rotulo,.diferenciais em{color:var(--ouro)}
+.diferenciais-lista>div{border-bottom-color:rgb(223 193 138 / .2);padding-block:21px}
+.diferenciais-lista dt{font:400 26px/1.25 var(--fonte-titulo);color:#f4e6d2}
+.diferenciais-lista dd{font-size:14px;color:#d8c8c6;line-height:1.85;max-width:53ch}
+.avaliacoes{min-height:0;padding-block:110px;background:#f7f2e9}
+.avaliacoes>.arte{display:none}
+.avaliacoes-grade{gap:6%;margin-top:58px}
+.depoimento{background:transparent;border-color:#cbb89d;min-height:260px}
+.depoimento blockquote p{font-size:clamp(28px,2.7vw,40px)}
+.depoimento .aspas{color:#a57c48}
+.depoimento figcaption{border-top:1px solid var(--linha);padding-top:18px}
+.depoimento strong{font-size:12px}
+.fonte-avaliacao{font-size:11px}
+.perguntas{background:#ede5d8;min-height:0;padding-block:110px}
+.perguntas>.arte{display:none}
+.perguntas h2{font-size:clamp(48px,4.6vw,70px)}
+.perguntas .painel--editorial>p{font-size:14px;max-width:36ch}
+.faq{background:transparent}
+.faq summary{font-size:14px;padding-block:25px}
+.faq p{font-size:14px}
+.loja-final{background:#201c1a;min-height:85svh;color:var(--marfim);padding-block:120px}
+.loja-final .arte--fundo{opacity:.45;mix-blend-mode:normal;mask-image:none;-webkit-mask-image:none;object-fit:cover;filter:brightness(.6)}
+.loja-convite{background:transparent;max-width:1000px;padding:20px 0}
+.loja-convite h2{font-size:clamp(58px,7.2vw,104px);margin-bottom:26px}
+.loja-convite em,.loja-convite .rotulo{color:var(--ouro)}
+.loja-convite>p{color:#e2d5c7;max-width:40ch}
+.loja-convite>.botao{background:var(--ouro);border-color:var(--ouro);color:#29211b;margin-top:36px}
+.loja-convite>.botao:hover{background:#f0d6a8}
+.convite-nota{display:block;font-size:10px;letter-spacing:.04em;color:#d8cbbb;margin-top:17px}
+.rodape{background:#171615;border-top:1px solid rgb(223 193 138 / .2);padding-block:50px}
+.rodape-painel>p{max-width:270px;color:#d3c1a3;font-size:25px}
+.whats{background:#292524;color:#eee5d6;border-color:#a28d70;box-shadow:none}
+@media(min-width:1600px){.momento{left:max(var(--gutter),calc((100vw - 1500px)/2))}}
+@media(max-width:1050px){
+ .menu{gap:18px}.topo-interior{gap:20px}.marca-logo{width:146px}.menu-cta{padding-inline:16px}
+ .momento{width:62vw}.momento--direita{width:44vw}.momento--final{width:48vw}
+ .editorial-peca--principal .editorial-foto{min-height:510px}
+ .editorial-peca--principal .editorial-legenda{padding:40px 12%}
+ .editorial-peca--principal h3{font-size:48px}
+ .diferenciais .secao-grade--direita{grid-template-columns:1fr minmax(0,480px);gap:6%}
+ .cabecalho-secao{column-gap:7%}
+}
+@media(max-width:760px){
+ .topo-interior{height:76px}.marca-logo{width:140px;height:46px}.menu{font-size:14px;background:#211d1c;letter-spacing:.03em}.menu-toggle{color:#f7f2e9}
+ .assinatura{font-size:9px;letter-spacing:.17em;margin-bottom:18px}
+ .momento,.momento--direita,.momento--final{width:auto;bottom:106px}
+ .painel--cinema h1{font-size:clamp(49px,12vw,76px);line-height:1.02;margin-bottom:20px}
+ .painel--cinema>p:not(.destaque){font-size:14px;line-height:1.8;max-width:32ch;margin-bottom:24px}
+ .momento--final .destaque{font-size:43px}
+ .cine-vinheta{background:linear-gradient(0deg,rgb(16 14 13 / .91),rgb(16 14 13 / .4) 56%,rgb(16 14 13 / .08))}
+ .cine-rodape{font-size:9px;padding-bottom:25px}.cine-instrucao{font-size:10px}
+ .botao{font-size:11px;min-height:53px;padding:16px 20px;gap:20px}
+ #sobre.sobre-video .sobre-leitura{background:linear-gradient(0deg,rgb(21 18 17 / .95),rgb(21 18 17 / .83) 48%,rgb(21 18 17 / .48)),linear-gradient(0deg,#201c1a,transparent 14%,transparent 88%,#201c1a)}
+ #sobre.sobre-video h2{font-size:clamp(42px,11vw,60px)}
+ #sobre.sobre-video p{font-size:14px;line-height:1.8}
+ #sobre.sobre-video .painel{background:transparent}
+ .secao{padding-block:76px}
+ .rotulo{font-size:9px;margin-bottom:24px}
+ .cabecalho-secao{display:block;padding:0}
+ .cabecalho-secao h2{font-size:clamp(46px,11.8vw,66px);margin-bottom:24px}
+ .cabecalho-secao>p{font-size:14px}
+ .editorial-grade{display:grid;grid-template-columns:1fr;gap:46px;margin-top:36px}
+ .editorial-peca{margin-top:0}
+ .editorial-peca--principal{display:block;grid-column:auto;margin-inline:calc(-1 * var(--gutter))}
+ .editorial-peca--principal .editorial-foto{min-height:0;height:auto;aspect-ratio:1}
+ .editorial-peca--principal .editorial-legenda{padding:36px var(--gutter) 42px}
+ .editorial-peca--principal h3{font-size:48px}
+ .editorial-peca--principal p{font-size:14px}
+ .editorial-peca--principal .link-editorial{margin-top:24px}
+ .editorial-foto,.editorial-peca--objeto .editorial-foto{height:auto;aspect-ratio:1.05}
+ .editorial-legenda{padding-top:24px}
+ .editorial-legenda h3{font-size:38px}
+ .editorial-legenda p{font-size:14px}
+ .editorial-legenda .assinatura{font-size:9px}
+ .colecoes-grade{display:flex;gap:34px}
+ .colecoes-texto h2{font-size:52px}
+ .colecoes-texto>p{font-size:14px}
+ .categoria span{font-size:30px}
+ .colecao-imagem{height:auto;aspect-ratio:1;margin:0}
+ .colecao-imagem .arte--produto{padding:20px}
+ .colecao-legenda{padding-top:20px}
+ .diferenciais{padding-top:340px}
+ .diferenciais .detalhe-arte{width:100%;height:330px;mask-image:linear-gradient(0deg,transparent,#000 20%);-webkit-mask-image:linear-gradient(0deg,transparent,#000 20%)}
+ .diferenciais .secao-grade--direita{display:block}
+ .diferenciais .painel--editorial{background:transparent;padding:20px 0 0}
+ .diferenciais h2{font-size:48px}
+ .diferenciais-lista dt{font-size:25px}
+ .diferenciais-lista dd{font-size:14px}
+ .avaliacoes-grade{margin-top:36px}
+ .depoimento{min-height:0;margin-top:32px}
+ .depoimento blockquote p{font-size:32px}
+ .perguntas h2{font-size:48px}
+ .faq summary{font-size:14px}
+ .loja-final{min-height:75svh;padding-block:90px}
+ .loja-convite{padding:0}
+ .loja-convite h2{font-size:53px}
+ .loja-convite>p{font-size:14px}
+ .loja-final .arte--fundo{opacity:.45}
+ .rodape{padding-block:42px 90px}
+ .rodape-painel>p{max-width:280px}
+}
+@media(max-width:760px) and (max-height:700px){
+ .momento,.momento--direita,.momento--final{bottom:80px}
+ .painel--cinema .assinatura{margin-bottom:12px}
+ .painel--cinema h1{font-size:48px;margin-bottom:14px}
+ .painel--cinema>p:not(.destaque){font-size:13px;margin-bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){.editorial-peca:hover .arte--galeria{transform:none}}
