@@ -190,3 +190,23 @@ h2{font-size:clamp(52px,5.8vw,88px);line-height:1.02}
  .painel--cinema>p:not(.destaque){font-size:13px;margin-bottom:18px}
 }
 @media(prefers-reduced-motion:reduce){.editorial-peca:hover .arte--galeria{transform:none}}
+.painel--cinema>p.cupom-hero{font-size:11px;line-height:1.8;color:#f4e7d3;margin-top:20px;margin-bottom:0;max-width:42ch}
+.cupom-hero strong{font-weight:600;color:#ead0a0}
+.cupom-codigo{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--ouro);white-space:nowrap}
+.cupom-convite{display:flex;align-items:center;justify-content:center;gap:32px;max-width:650px;margin:32px auto 0;padding:22px 28px;border:1px solid rgb(223 193 138 / .45);background:rgb(32 28 26 / .55)}
+.cupom-vantagem{font-size:12px;line-height:1.6;text-align:left;max-width:230px;color:#eadbc6}
+.cupom-vantagem strong{font:400 52px/1 var(--fonte-titulo);color:var(--ouro);display:block;margin-bottom:5px}
+.cupom-instrucao{font-size:10px;color:#e2d5c7;text-align:left;padding-left:32px;border-left:1px solid rgb(223 193 138 / .3)}
+.cupom-instrucao .cupom-codigo{display:block;margin-top:9px;font-size:14px}
+.loja-convite .cupom-convite+.botao{margin-top:26px}
+.diferenciais .detalhe-arte{object-position:center}
+@media(max-width:760px){
+ .painel--cinema>p.cupom-hero{font-size:10px;margin-top:15px;line-height:1.7}
+ .cupom-hero .cupom-codigo{font-size:10px}
+ .cupom-convite{gap:18px;padding:20px 16px}
+ .cupom-vantagem{font-size:11px;max-width:130px}
+ .cupom-vantagem strong{font-size:46px}
+ .cupom-instrucao{padding-left:18px}
+ .cupom-instrucao .cupom-codigo{font-size:11px;letter-spacing:.05em}
+ .diferenciais .detalhe-arte{object-position:center 62%}
+}
